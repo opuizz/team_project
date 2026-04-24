@@ -1,0 +1,197 @@
+/* header */
+#header {
+  width: 100%;
+  height: 85px;
+  background-color: #fff;
+}
+
+/* main */
+#top3_main {
+  width: 100%;
+  background: url(../img/sub1_img/테이블1.png);
+  background-repeat: no-repeat;
+  position: absolute;
+  margin-top: 50px;
+}
+img.img1 {
+  width: 20%;
+  position: relative;
+  top: 107px;
+  left: 188px;
+}
+.top1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5%;
+}
+.top1 img {
+  width: 60%;
+}
+.top1 img:hover {
+  position: relative;
+  top: 30%;
+  left: 0;
+}
+.top1 .food {
+  width: 30%;
+}
+.food h1 {
+  font-size: 121px;
+  font-weight: bold;
+  display: inline;
+}
+.food h2 {
+  font-size: 84px;
+  font-weight: bold;
+  padding-top: 36px;
+  padding-bottom: 63px;
+}
+.food h3 {
+  font-size: 64px;
+  font-weight: bold;
+
+  display: inline;
+}
+.food button {
+  background-color: #fff;
+  margin-left: 49%;
+  padding: 23px 31px;
+  border-radius: 10px;
+  color: #000;
+}
+.food p {
+  font-size: 24px;
+  font-weight: bold;
+  display: inline;
+}
+.food i {
+  font-size: 24px;
+  font-weight: bold;
+  display: inline;
+}
+/* //top1 */
+
+.top2 {
+  position: relative;
+  top: -485px;
+  left: 0;
+  z-index: 1;
+  background: url(../img/sub1_img/테이블2.png);
+  background-position-y: 20%;
+  background-repeat: no-repeat;
+}
+.top2 .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15%;
+}
+.top2 img {
+  width: 50%;
+}
+.top2 img:hover {
+  position: relative;
+  top: -80px;
+  left: 0;
+}
+.top2 .food2 {
+  width: 30%;
+  padding-top: 20%;
+}
+.food2 h1 {
+  font-size: 121px;
+  font-weight: bold;
+  display: inline;
+}
+.food2 h2 {
+  font-size: 84px;
+  font-weight: bold;
+  padding-top: 36px;
+  padding-bottom: 63px;
+}
+.food2 h3 {
+  font-size: 64px;
+  font-weight: bold;
+
+  display: inline;
+}
+.food2 button {
+  background-color: #fff;
+  margin-left: 49%;
+  padding: 23px 31px;
+  border-radius: 10px;
+  color: #000;
+}
+.food2 p {
+  font-size: 24px;
+  font-weight: bold;
+  display: inline;
+}
+.food2 i {
+  font-size: 24px;
+  font-weight: bold;
+  display: inline;
+}
+/* //top2 */
+
+.top3 {
+  z-index: 2;
+  position: relative;
+  top: -806px;
+  left: 0;
+  z-index: 1;
+  background: url(../img/sub1_img/테이블3.png);
+  background-position-y: 20%;
+  background-repeat: no-repeat;
+}
+.top3 .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15%;
+}
+.top3 img {
+  width: 50%;
+  padding-top: 10%;
+}
+.top3 img:hover {
+  position: relative;
+  top: -80px;
+  left: 0;
+}
+.top3 .food3 {
+  width: 30%;
+  padding-top: 10%;
+}
+.food3 h1 {
+  font-size: 121px;
+  font-weight: bold;
+  display: inline;
+}
+.food3 h2 {
+  font-size: 84px;
+  font-weight: bold;
+  padding-top: 36px;
+  padding-bottom: 63px;
+}
+.food3 h3 {
+  font-size: 64px;
+  font-weight: bold;
+
+  display: inline;
+}
+.food3 button {
+  background-color: #fff;
+  margin-left: 49%;
+  padding: 23px 31px;
+  border-radius: 10px;
+  color: #000;
+}
+.food3 p {
+  font-size: 24px;
+  font-weight: bold;
+  display: inline;
+}
+.food3 i {
+  font-size: 24px;
+  font-weight: bold;
+  display: inline;
+}
